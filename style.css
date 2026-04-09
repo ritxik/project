@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: black;
+  color: rgb(250, 248, 248);
+}
+
+nav a {
+  color: rgb(247, 245, 245);
+  margin: 10px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px;
+  background: #111;
+  color: white;
+}
+
+.hero button {
+  padding: 10px 20px;
+  background: rgb(250, 249, 249);
+  border: none;
+  cursor: pointer;
+}
+
+/* PRODUCTS */
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  border: 2px solid #010c0f;
+  padding: 20px;
+  text-align: center;
+}
+
+.card img {
+  width: 40%;
+}
+
+.card button {
+  background: black;
+  color: rgb(212, 212, 212);
+  padding: 10px;
+  border: none;
+}
+button:hover {
+  background-color: red;
+}
+div button {
+  border-radius: 20px;
+}
+section button {
+  border-radius: 20px;
+}
+.shirts {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+.box {
+  border: 2px solid #010c0f;
+  padding: 20px;
+  text-align: center;
+}
+.box2 {
+  border: 2px solid #010c0f;
+  padding: 20px;
+  text-align: center;
+}
